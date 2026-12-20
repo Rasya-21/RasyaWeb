@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cakrawala Bahari | Profil &amp; Infografis Penumpang Pelayaran Dalam Negeri (2025–2026)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); }
+  </style>
+</head>
+<body id="top" class="antialiased">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-200 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-sky-700 text-white flex items-center justify-center font-bold text-lg shadow-sm">CB</div>
+        <div class="leading-tight">
+          <div class="font-bold text-slate-900 text-sm sm:text-base">Cakrawala Bahari</div>
+          <div class="text-xs text-slate-500">Riset &amp; Infografis Pelayaran Dalam Negeri</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#ringkasan" class="hover:text-sky-700 transition">Ringkasan</a>
+        <a href="#infografis" class="hover:text-sky-700 transition">Infografis</a>
+        <a href="#grafik" class="hover:text-sky-700 transition">Grafik</a>
+        <a href="#tabel" class="hover:text-sky-700 transition">Tabel Data</a>
+        <a href="#penyusun" class="hover:text-sky-700 transition">Penyusun</a>
+      </nav>
+      <a href="https://www.bps.go.id/id/query-builder" target="_blank" class="px-3.5 py-2 rounded-lg bg-sky-700 text-white text-xs sm:text-sm font-semibold hover:bg-sky-800 transition shadow-sm">Sumber BPS</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-900 to-cyan-900 text-white py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-medium text-sky-200">
+          Cakrawala Bahari • Data BPS 2025–2026
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Memotret Dinamika Pelayaran Dalam Negeri Indonesia
+        </h1>
+        <p class="text-sky-100/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+          <strong>Cakrawala Bahari</strong> menyajikan profil data dan infografis interaktif arus keberangkatan serta kedatangan penumpang di 5 pelabuhan utama Indonesia—Belawan, Tanjung Priok, Tanjung Perak, Balikpapan, dan Makassar.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#infografis" class="px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-semibold text-sm transition shadow-lg">Jelajahi Infografis</a>
+          <a href="https://www.bps.go.id/id/query-builder" target="_blank" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition">Verifikasi di BPS ↗</a>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 space-y-5 shadow-2xl">
+          <div class="flex items-center justify-between text-xs uppercase tracking-wider text-sky-200 font-semibold">
+            <span>Sorotan Utama Jan–Okt 2026</span>
+            <span>5 Pelabuhan Utama</span>
+          </div>
+          <div>
+            <div class="text-4xl sm:text-5xl font-extrabold text-white">4.333.040</div>
+            <p class="text-sm text-sky-100 mt-1">Total arus penumpang nasional (keberangkatan &amp; kedatangan) pada Januari–Oktober 2026, naik dari 3.671.592 pada periode yang sama 2025.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/15">
+            <div>
+              <div class="text-xs text-sky-200">Pertumbuhan YoY</div>
+              <div class="text-xl font-bold text-emerald-300">+18,02%</div>
+              <div class="text-xs text-sky-100/80">Jan–Okt 2026 vs 2025</div>
+            </div>
+            <div>
+              <div class="text-xs text-sky-200">Pelabuhan Terpadat</div>
+              <div class="text-xl font-bold text-amber-300">Tanjung Perak</div>
+              <div class="text-xs text-sky-100/80">1,83 juta penumpang</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ringkasan KPI -->
+  <section id="ringkasan" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-10">
+      <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Ikhtisar 2025–2026</div>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Ringkasan Arus per Pelabuhan Utama</h2>
+      <p class="text-slate-600 mt-2 max-w-2xl">Perbandingan total arus penumpang periode Januari–Oktober 2026 terhadap periode yang sama tahun 2025 dalam persentase pertumbuhan (YoY).</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5" id="kpiCards"></div>
+  </section>
+
+  <!-- Infografis Interaktif -->
+  <section id="infografis" class="py-16 bg-slate-100/80 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Infografis Interaktif</div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Eksplorasi Komposisi Penumpang per Periode</h2>
+        </div>
+        <div class="inline-flex rounded-xl bg-white p-1 border border-slate-200 shadow-sm">
+          <button onclick="setPeriod('2025')" id="btn2025" class="px-4 py-2 rounded-lg text-sm font-semibold transition bg-sky-700 text-white">2025 (Full Year)</button>
+          <button onclick="setPeriod('2026')" id="btn2026" class="px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900">2026 (Jan–Okt)</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-5">
+          <div class="inline-flex items-center px-2.5 py-1 rounded-md bg-sky-50 text-sky-700 text-xs font-bold" id="infoBadge">Tahun 2025 (Full Year)</div>
+          <h3 class="text-xl font-bold text-slate-900" id="infoTitle">Dominasi Tanjung Perak &amp; Arus Stabil</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" id="infoDesc"></p>
+          <div class="grid grid-cols-2 gap-4 pt-3 border-t border-slate-100">
+            <div class="p-3 rounded-xl bg-slate-50">
+              <div class="text-xs text-slate-500">Tertinggi</div>
+              <div class="text-sm font-bold text-slate-900 mt-0.5" id="infoHigh">-</div>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50">
+              <div class="text-xs text-slate-500">Terendah</div>
+              <div class="text-sm font-bold text-slate-900 mt-0.5" id="infoLow">-</div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <canvas id="donutChart" height="140"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visualisasi Statistik -->
+  <section id="grafik" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-10">
+      <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Visualisasi Statistik</div>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Tren Bulanan &amp; Perbandingan 2025 vs 2026</h2>
+      <p class="text-slate-600 mt-2">Grafik responsif yang merangkum pergerakan bulanan dan perbandingan arus penumpang antar pelabuhan utama.</p>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-base font-bold text-slate-900 mb-1">Tren Bulanan Total Arus Nasional</h3>
+        <p class="text-xs text-slate-500 mb-4">Line Chart (2025 Jan–Des vs 2026 Jan–Okt)</p>
+        <canvas id="lineChart" height="180"></canvas>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <h3 class="text-base font-bold text-slate-900 mb-1">Perbandingan Pelabuhan (Jan–Okt)</h3>
+        <p class="text-xs text-slate-500 mb-4">Grouped Bar Chart (2025 vs 2026)</p>
+        <canvas id="barChart" height="180"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabel Data -->
+  <section id="tabel" class="py-16 bg-slate-100/80 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-700">Dataset Lengkap</div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Tabel Rekapitulasi Pelabuhan Utama</h2>
+        </div>
+        <button onclick="downloadCSV()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-sm font-semibold transition shadow-sm">
+          Unduh CSV
+        </button>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="min-w-full divide-y divide-slate-200 text-sm">
+            <thead class="bg-slate-50 text-slate-700 font-semibold">
+              <tr>
+                <th class="px-4 py-3 text-left">Pelabuhan Utama</th>
+                <th class="px-4 py-3 text-right">2025 (Full)</th>
+                <th class="px-4 py-3 text-right">2025 (Jan–Okt)</th>
+                <th class="px-4 py-3 text-right">Keberangkatan 2026</th>
+                <th class="px-4 py-3 text-right">Kedatangan 2026</th>
+                <th class="px-4 py-3 text-right">Total 2026 (Jan–Okt)</th>
+                <th class="px-4 py-3 text-right">Pertumbuhan YoY</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-3">Satuan: Orang. Data 2026 mencakup Januari–Oktober (November–Desember belum tersedia). Sumber resmi: Badan Pusat Statistik (BPS).</p>
+    </div>
+  </section>
+
+  <!-- Identitas Penyusun -->
+  <section id="penyusun" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-2 gap-8 items-stretch">
+      <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-700 mb-4">Identitas Penyusun</div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-14 h-14 rounded-2xl bg-sky-700 text-white flex items-center justify-center font-bold text-xl shadow-md">MR</div>
+            <div>
+              <h2 class="text-xl font-bold text-slate-900">M.Rasya Habibur Rohman</h2>
+              <p class="text-sm text-slate-500">Penyusun Profil • Cakrawala Bahari</p>
+            </div>
+          </div>
+          <dl class="space-y-3 text-sm border-t border-slate-100 pt-5">
+            <div class="flex justify-between gap-4">
+              <dt class="text-slate-500">Nama Lengkap</dt>
+              <dd class="font-semibold text-slate-900 text-right">M.Rasya Habibur Rohman</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt class="text-slate-500">NIM</dt>
+              <dd class="font-semibold text-slate-900 text-right">26101011</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt class="text-slate-500">Program Studi</dt>
+              <dd class="font-semibold text-slate-900 text-right">Informatika</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt class="text-slate-500">Institusi</dt>
+              <dd class="font-semibold text-slate-900 text-right">STTM AR FACHRUDDIN</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 text-white rounded-2xl p-8 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-3">Validasi &amp; Referensi</div>
+          <h2 class="text-2xl font-bold mb-3">Sumber Data Resmi BPS</h2>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Seluruh angka keberangkatan dan kedatangan penumpang pelayaran dalam negeri yang dipublikasikan di <strong>Cakrawala Bahari</strong> bersumber dari data <strong>Badan Pusat Statistik (BPS) Republik Indonesia</strong> untuk 5 pelabuhan utama periode 2025–2026.
+          </p>
+        </div>
+        <div class="mt-6 pt-5 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+          <div class="text-xs text-slate-300">Lembaga: BPS RI • Rentang: 2025–2026</div>
+          <a href="https://www.bps.go.id/id/query-builder" target="_blank" class="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold transition">Kunjungi BPS Query Builder</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>© 2026 Cakrawala Bahari. Disusun oleh M.Rasya Habibur Rohman (26101011) — Informatika STTM AR FACHRUDDIN.</p>
+      <a href="#top" class="text-sky-400 hover:text-sky-300 font-semibold">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const portData = [{"port": "Belawan", "dep25": 155296, "arr25": 146248, "tot25": 301544, "tot25_jo": 251558, "dep26_jo": 146323, "arr26_jo": 136260, "tot26_jo": 282583, "yoy": 12.33}, {"port": "Tanjung Priok", "dep25": 239762, "arr25": 240341, "tot25": 480103, "tot25_jo": 387059, "dep26_jo": 250815, "arr26_jo": 256433, "tot26_jo": 507248, "yoy": 31.05}, {"port": "Tanjung Perak", "dep25": 825536, "arr25": 904728, "tot25": 1730264, "tot25_jo": 1532649, "dep26_jo": 880027, "arr26_jo": 947004, "tot26_jo": 1827031, "yoy": 19.21}, {"port": "Balikpapan", "dep25": 410488, "arr25": 400932, "tot25": 811420, "tot25_jo": 687324, "dep26_jo": 415440, "arr26_jo": 368681, "tot26_jo": 784121, "yoy": 14.08}, {"port": "Makassar", "dep25": 478523, "arr25": 484008, "tot25": 962531, "tot25_jo": 813002, "dep26_jo": 464467, "arr26_jo": 467590, "tot26_jo": 932057, "yoy": 14.64}];
+    const monthlyData = [{"month": "Januari", "tot25": 335398, "tot26": 330822, "yoy": -1.4}, {"month": "Februari", "tot25": 239886, "tot26": 285024, "yoy": 18.8}, {"month": "Maret", "tot25": 420984, "tot26": 538622, "yoy": 27.9}, {"month": "April", "tot25": 606181, "tot26": 623251, "yoy": 2.8}, {"month": "Mei", "tot25": 351933, "tot26": 323889, "yoy": -8.0}, {"month": "Juni", "tot25": 383554, "tot26": 488195, "yoy": 27.3}, {"month": "Juli", "tot25": 500558, "tot26": 595193, "yoy": 18.9}, {"month": "Agustus", "tot25": 292446, "tot26": 394715, "yoy": 35.0}, {"month": "September", "tot25": 271021, "tot26": 362421, "yoy": 33.7}, {"month": "Oktober", "tot25": 269631, "tot26": 390908, "yoy": 45.0}, {"month": "November", "tot25": 242514, "tot26": null, "yoy": null}, {"month": "Desember", "tot25": 371756, "tot26": null, "yoy": null}];
+    const fmt = (n) => new Intl.NumberFormat('id-ID').format(n);
+
+    // Render KPI Cards
+    const kpiContainer = document.getElementById('kpiCards');
+    portData.forEach(item => {
+      const badgeClass = item.yoy >= 0 ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700';
+      const card = document.createElement('div');
+      card.className = 'bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:shadow-md transition';
+      card.innerHTML = `
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold px-2 py-0.5 rounded-full ${badgeClass}">+${item.yoy.toFixed(1).replace('.',',')}% YoY</span>
+        </div>
+        <h3 class="font-bold text-slate-900 text-sm">${item.port}</h3>
+        <div class="text-2xl font-extrabold text-sky-800 mt-1">${fmt(item.tot26_jo)}</div>
+        <div class="text-xs text-slate-500 mt-2">2025 (Jan–Okt): ${fmt(item.tot25_jo)}</div>
+      `;
+      kpiContainer.appendChild(card);
+    });
+
+    // Render Table
+    const tbody = document.getElementById('tableBody');
+    portData.forEach(item => {
+      const tr = document.createElement('tr');
+      tr.className = 'hover:bg-slate-50';
+      tr.innerHTML = `
+        <td class="px-4 py-3 font-semibold text-slate-900">${item.port}</td>
+        <td class="px-4 py-3 text-right">${fmt(item.tot25)}</td>
+        <td class="px-4 py-3 text-right">${fmt(item.tot25_jo)}</td>
+        <td class="px-4 py-3 text-right">${fmt(item.dep26_jo)}</td>
+        <td class="px-4 py-3 text-right">${fmt(item.arr26_jo)}</td>
+        <td class="px-4 py-3 text-right font-semibold text-sky-800">${fmt(item.tot26_jo)}</td>
+        <td class="px-4 py-3 text-right font-semibold text-emerald-700">+${item.yoy.toFixed(2).replace('.',',')}%</td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    // Donut Chart
+    let donutChart = null;
+    function setPeriod(year) {
+      const is25 = year === '2025';
+      document.getElementById('btn2025').className = is25 ? 'px-4 py-2 rounded-lg text-sm font-semibold transition bg-sky-700 text-white' : 'px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900';
+      document.getElementById('btn2026').className = !is25 ? 'px-4 py-2 rounded-lg text-sm font-semibold transition bg-sky-700 text-white' : 'px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900';
+
+      document.getElementById('infoBadge').textContent = is25 ? 'Tahun 2025 (Full Year)' : 'Tahun 2026 (Jan–Okt)';
+      document.getElementById('infoTitle').textContent = is25 ? 'Dominasi Tanjung Perak Sepanjang 2025' : 'Pertumbuhan Merata di Lima Pelabuhan';
+      document.getElementById('infoDesc').textContent = is25
+        ? 'Sepanjang 2025, total arus nasional mencapai 4.285.862 penumpang. Tanjung Perak menjadi simpul tersibuk dengan 1.730.264 penumpang.'
+        : 'Pada Januari–Oktober 2026, seluruh pelabuhan utama mencatatkan pertumbuhan positif. Tanjung Priok melonjak paling cepat sebesar +31,05% YoY.';
+
+      const values = portData.map(d => is25 ? d.tot25 : d.tot26_jo);
+      const maxVal = Math.max(...values);
+      const minVal = Math.min(...values);
+      const highPort = portData[values.indexOf(maxVal)].port;
+      const lowPort = portData[values.indexOf(minVal)].port;
+
+      document.getElementById('infoHigh').textContent = `${highPort} (${fmt(maxVal)})`;
+      document.getElementById('infoLow').textContent = `${lowPort} (${fmt(minVal)})`;
+
+      if (donutChart) donutChart.destroy();
+      donutChart = new Chart(document.getElementById('donutChart'), {
+        type: 'doughnut',
+        data: {
+          labels: portData.map(d => d.port),
+          datasets: [{
+            data: values,
+            backgroundColor: ['#0369a1', '#0ea5e9', '#0f766e', '#f59e0b', '#6366f1']
+          }]
+        },
+        options: {
+          responsive: true,
+          plugins: { legend: { position: 'bottom' } }
+        }
+      });
+    }
+    setPeriod('2025');
+
+    // Line Chart
+    new Chart(document.getElementById('lineChart'), {
+      type: 'line',
+      data: {
+        labels: monthlyData.map(d => d.month),
+        datasets: [
+          {
+            label: '2025',
+            data: monthlyData.map(d => d.tot25),
+            borderColor: '#64748b',
+            backgroundColor: 'rgba(100,116,139,0.1)',
+            tension: 0.3,
+            fill: true
+          },
+          {
+            label: '2026 (Jan–Okt)',
+            data: monthlyData.map(d => d.tot26),
+            borderColor: '#0369a1',
+            backgroundColor: 'rgba(3,105,161,0.12)',
+            tension: 0.3,
+            fill: true
+          }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+    });
+
+    // Bar Chart
+    new Chart(document.getElementById('barChart'), {
+      type: 'bar',
+      data: {
+        labels: portData.map(d => d.port),
+        datasets: [
+          {
+            label: '2025 (Jan–Okt)',
+            data: portData.map(d => d.tot25_jo),
+            backgroundColor: '#94a3b8'
+          },
+          {
+            label: '2026 (Jan–Okt)',
+            data: portData.map(d => d.tot26_jo),
+            backgroundColor: '#0369a1'
+          }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+    });
+
+    // CSV Download
+    function downloadCSV() {
+      const header = ['Pelabuhan Utama','2025 Full','2025 Jan-Okt','Keberangkatan 2026','Kedatangan 2026','Total 2026 Jan-Okt','Pertumbuhan YoY (%)'];
+      const rows = portData.map(d => [d.port, d.tot25, d.tot25_jo, d.dep26_jo, d.arr26_jo, d.tot26_jo, d.yoy]);
+      const csv = [header.join(','), ...rows.map(r => r.join(','))].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'data_pelayaran_dalam_negeri_2025_2026.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
